@@ -8,7 +8,7 @@ Associate Software Engineer focused on backend systems and practical AI-enabled 
 
 ## Selected work
 
-- **AI FitMate** — a mobile computer-vision coaching prototype using Flutter, OpenCV, and MediaPipe Pose.
+- **AI FitMate** — a Flutter fitness-coaching prototype using camera input and Google ML Kit for pose analysis. Try the [live web demo](https://talhaaaa-amin.github.io/FYP_AI_FIT_MATE/) or browse the [source code](https://github.com/talhaaaa-amin/FYP_AI_FIT_MATE).
 - **BeeTwin** — a digital-twin monitoring prototype using sensor-oriented inputs and machine-learning risk predictions.
 
 ## Technologies
