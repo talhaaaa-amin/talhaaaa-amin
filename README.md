@@ -8,7 +8,6 @@ Associate Software Engineer focused on backend systems and practical AI-enabled 
 
 ## Selected work
 
-- [LegalMind](https://github.com/talhaaaa-amin/LegalMind) — a legal-document workspace prototype with PDF processing, semantic retrieval, and source-linked answers.
 - **AI FitMate** — a mobile computer-vision coaching prototype using Flutter, OpenCV, and MediaPipe Pose.
 - **BeeTwin** — a digital-twin monitoring prototype using sensor-oriented inputs and machine-learning risk predictions.
 
