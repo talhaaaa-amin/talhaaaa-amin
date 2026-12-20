@@ -4,6 +4,7 @@ Associate Software Engineer focused on backend systems and practical AI-enabled 
 
 - **Current focus:** Java backend engineering, APIs, SQL, and applied AI
 - **Education:** BS Computer Science, FAST-NUCES Lahore (2022–2026)
+- **Portfolio:** [View my selected work](https://talhaaaa-amin-github-io.vercel.app/Portfolio/)
 - **LinkedIn:** [talha-amin-318754346](https://www.linkedin.com/in/talha-amin-318754346/)
 
 ## Selected work
